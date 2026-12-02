@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=SF+Mono&size=22&pause=1100&color=64D2FF&center=true&vCenter=true&width=850&lines=Senior+iOS+Engineer;Swift+6+%7C+SwiftUI+%7C+UIKit;SDK+Engineering+%7C+Clean+Architecture;Offline-First+%7C+Performance+%7C+AI+Integration" alt="Senior iOS Engineer — Swift, architecture, SDKs and performance" />
+  <img src="https://readme-typing-svg.demolab.com?font=SF+Mono&size=22&pause=1100&color=64D2FF&center=true&vCenter=true&width=850&lines=Senior+iOS+Engineer;Swift+6+%7C+SwiftUI+%7C+UIKit;SDK+Engineering+%7C+Clean+Architecture;Offline-First+%7C+Performance;AI-First+Engineering+%7C+Technical+Leadership" alt="Senior iOS Engineer — Swift, architecture, SDKs and performance" />
 </p>
 
 <p align="center">
@@ -35,9 +35,11 @@
 
 ## 👋 Hello, I'm Siddharth
 
-**Senior iOS Engineer · Swift Specialist · iOS Architect**
+**Senior iOS Engineer · Mobile Architecture & SDK Engineering · AI-First Development**
 
-I build scalable, reliable and maintainable native iOS applications. With **7+ years of experience**, my work spans modern Swift, legacy Objective-C, modular SDKs and enterprise mobile architecture.
+I build scalable, reliable and maintainable native iOS applications. With **10+ years of experience**, my work spans modern Swift, legacy Objective-C, modular SDKs and enterprise mobile architecture.
+
+My work includes transforming a standalone enterprise iOS application into an embeddable XCFramework, owning SDK integration and releases, guiding architecture across repositories, and mentoring engineers through code reviews and technical standards.
 
 I care about the engineering beneath the interface: predictable concurrency, secure authentication, resilient offline experiences, measurable performance and APIs that remain easy to evolve.
 
@@ -47,6 +49,14 @@ I care about the engineering beneath the interface: predictable concurrency, sec
   <img src="https://img.shields.io/badge/ARCHITECTURE-Modular-5E5CE6?style=flat-square" />
   <img src="https://img.shields.io/badge/MINDSET-Performance%20First-30A46C?style=flat-square" />
 </p>
+
+## 🏆 Career highlights
+
+- **10+ years** in mobile software engineering.
+- **2 enterprise XCFramework SDKs** — application capabilities and push notifications.
+- **3 professional recognition awards** for delivery quality and engineering contributions.
+- **49 episodes** of the Swift Concurrency Visual Handbook, published on LinkedIn.
+- Technical direction, developer mentoring, code review and SDK release ownership.
 
 ## 🧭 What I work on
 
@@ -64,7 +74,7 @@ I care about the engineering beneath the interface: predictable concurrency, sec
   <tr>
     <td width="50%" valign="top">
       <h3>📦 SDK Engineering</h3>
-      Reusable frameworks, Swift Package Manager, public API design and integration workflows.
+      XCFramework distribution, Swift Package Manager, public API design and host-app integration.
     </td>
     <td width="50%" valign="top">
       <h3>🔐 Security & Identity</h3>
@@ -118,6 +128,10 @@ I care about the engineering beneath the interface: predictable concurrency, sec
   <img src="https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=111827" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-181717?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
+
+**AI-assisted engineering**
+
+Claude · Claude Code · ChatGPT · OpenAI Codex · Gemini · GitHub Copilot · Antigravity · Windsurf
 
 ## 🚀 Selected projects
 
@@ -174,14 +188,28 @@ Commercial client work is covered by confidentiality agreements. The following s
 - **Performance & reliability** — Instruments profiling, memory ownership, retain-cycle investigation and launch/rendering improvements.
 - **Accessibility** — VoiceOver, Dynamic Type, accessible touch targets and inclusive interaction patterns.
 
+### Flagship engineering work
+
+- **Enterprise application-to-SDK transformation** — packaged existing native application capabilities into reusable XCFrameworks for host-app integration, including a dedicated push notification SDK.
+- **Messaging architecture** — modular Swift integration with a Rust-based messaging SDK, supporting lifecycle, media and notification workflows.
+- **Offline-first CRM** — local database-backed customer and order workflows, with practical AI assistant integration.
+- **Technical leadership** — architecture standards, Swift 6 adoption, release automation, code review and mentoring.
+
 ## 🗺️ Career journey
 
 | Period | Engineering focus |
 |:--|:--|
-| **2015–2019** | iOS foundations · Objective-C · Swift adoption · UIKit · Core Graphics |
-| **2019–2023** | Native iOS development · Clean Architecture · Enterprise apps · Authentication SDKs |
-| **2023–2026** | Modern Swift · SwiftUI · Swift 6 concurrency · SPM modularization |
-| **2026+** | Advanced systems · On-device AI · Spatial computing · Framework design |
+| **2015–2018** | Mobile App Developer · Android to native iOS specialization |
+| **2018–2020** | iOS App Developer · Independent feature delivery and API integration |
+| **2020–2023** | iOS Developer → Senior iOS Developer · Enterprise communication and workforce products |
+| **2023–Present** | Senior Software Engineer · SDK architecture, technical direction and release ownership |
+
+## 📚 Technical publications
+
+- **Swift Concurrency Visual Handbook** — 49 episodes covering Swift 6, actors, Sendable, structured concurrency and actor isolation.
+- **iOS Performance Clinic** — practical investigations into memory management, Instruments profiling and application responsiveness.
+
+Read the series on [LinkedIn](https://www.linkedin.com/in/sidshah13/).
 
 ## 🔬 Current interests
 

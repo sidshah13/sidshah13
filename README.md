@@ -280,7 +280,7 @@ The examples below describe recurring engineering problem spaces from profession
 </p>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#1](undefined) in [SIDSHA-INFOTECH/TARQIX](https://github.com/SIDSHA-INFOTECH/TARQIX)
+1. 💪 Opened PR [#2](undefined) in [SIDSHA-INFOTECH/TARQIX](https://github.com/SIDSHA-INFOTECH/TARQIX)
 <!--END_SECTION:activity-->
 
 ## 🤝 Let's connect
